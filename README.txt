@@ -1,4 +1,4 @@
-SENTRIX CYBER SECURITY — WEBSITE (v2)
+SANTRIX CYBER SECURITY — WEBSITE (v2)
 =====================================
 
 FILES
